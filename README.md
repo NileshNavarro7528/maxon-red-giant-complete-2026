@@ -70,3 +70,4 @@ After Effects 2024 and newer, Premiere Pro 2024 and newer, and DaVinci Resolve 1
 Maxon, Red Giant, Trapcode, Magic Bullet, and Universe are trademarks of Maxon Computer GmbH or its affiliates. Plugin behavior and host compatibility are governed by the current Maxon license agreement.
 
 <!-- m:911b37a94e -->
+
